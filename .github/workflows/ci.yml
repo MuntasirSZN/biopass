@@ -74,7 +74,7 @@ jobs:
           # Container checks (test/README.md): pull requests only, never on
           # push to main.
           if [ "$EVENT" = pull_request ]; then
-            match packaging '^app/src-tauri/scripts/|^app/src-tauri/tauri\.conf\.json$|^auth/(pam|core|keyring|store|models)/|^aur/|^nix/|^test/|^Makefile$|^\.github/workflows/(verify-(install|build)|build-packages)\.yaml$'
+            match packaging '^app/src-tauri/scripts/|^app/src-tauri/tauri\.conf\.json$|^auth/(pam|core|keyring|store|models)/|^aur/|^test/|^Makefile$|^\.github/workflows/(verify-(install|build)|build-packages)\.yaml$'
             match distro '^auth/|^test/(container|distros|lib)/|^test/setup\.sh$|^Makefile$|^\.github/workflows/verify-build\.yaml$'
             echo "build=false" >> "$GITHUB_OUTPUT"
             echo 'arches=["amd64"]' >> "$GITHUB_OUTPUT"
